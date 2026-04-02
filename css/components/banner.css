@@ -1,0 +1,25 @@
+.banner {
+  height: 100vh;
+
+  background-image:
+    linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url("../../images/background.jpg");
+
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.banner p {
+  margin-bottom: 20px;
+}
+
+/* CONTAINER DES BOUTONS */
+.buttons {
+  display: flex;
+  gap: 20px;
+}
